@@ -1,0 +1,17 @@
+/* Палитра в духе Кинопоиска */
+:root {
+  --bg:        #1f1f1f;
+  --bg-elev:   #2a2a2a;
+  --bg-card:   #262626;
+  --text:      #eaeaea;
+  --text-dim:  #888;
+  --accent:    #ff6600;
+  --accent-h:  #ff8533;
+  --green:     #3bb33b;
+  --gray:      #777;
+  --red:       #c63d3d;
+  --border:    #333;
+  --radius:    8px;
+  --shadow:    0 4px 20px rgba(0, 0, 0, .5);
+  --max-w:     1440px;
+}
